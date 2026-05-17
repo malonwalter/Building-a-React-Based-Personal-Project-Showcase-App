@@ -5,7 +5,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="navbar-container">
         <Link to="/" className="logo">
-          Mahlon Coffee Shop
+          Mahlon Coffee Shop!
         </Link>
 
         <nav className="nav-links">
